@@ -1,0 +1,138 @@
+schema_version: 1
+license: CC-BY-4.0
+specs:
+- id: riscv-isa-manual
+  title: RISC-V Instruction Set Manual (Unprivileged & Privileged)
+  filename: riscv-spec.pdf
+  repo: riscv/riscv-isa-manual
+  release_tag: riscv-isa-release-2c95522-2026-12-21
+  source_url: https://github.com/riscv/riscv-isa-manual/releases/tag/riscv-isa-release-2c95522-2026-12-21
+  license: CC-BY-4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  bytes: 9107025
+  sha256: 51cbe37ec446b5324a5aeb99157d81682bf2012a22e1ff4f902a82bb288ca9e3
+  topics:
+  - unprivileged
+  - privileged
+  - csr
+  - mmu
+  - sv39
+  - sv48
+  - sv57
+  - pmp
+  - pbmt
+  - svnapot
+  - h-ext
+  - zicbom
+  - zicboz
+  - zicbop
+  - zifencei
+  - a-ext
+  - c-ext
+  - rvv
+- id: riscv-norm-rules
+  title: RISC-V ISA Normative Rules Extract
+  filename: norm-rules.pdf
+  repo: riscv/riscv-isa-manual
+  release_tag: riscv-isa-release-2c95522-2026-12-21
+  source_url: https://github.com/riscv/riscv-isa-manual/releases/tag/riscv-isa-release-2c95522-2026-12-21
+  license: CC-BY-4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  bytes: 4411967
+  sha256: 1e00dea9ad9490bc182cd217a8d9376690c5af258ddc4830e54eccb2b6cc517d
+  topics:
+  - normative
+  - rules
+  - csr
+  - mmu
+  - isa
+  - assertions
+- id: riscv-aia
+  title: RISC-V Advanced Interrupt Architecture (AIA)
+  filename: riscv-interrupts-20250312.pdf
+  repo: riscv/riscv-aia
+  release_tag: '20250312'
+  source_url: https://github.com/riscv/riscv-aia/releases/tag/20250312
+  license: CC-BY-4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  bytes: 827669
+  sha256: 2d359579dcb84c6d00a1b284db3a7f8ec8c87764d96406a45cbaa9052f04c7c8
+  topics:
+  - aia
+  - imsic
+  - aplic
+  - interrupts
+  - msi
+- id: riscv-debug
+  title: RISC-V Debug Specification (incl. Sdtrig Triggers)
+  filename: riscv-debug-specification.pdf
+  repo: riscv/riscv-debug-spec
+  release_tag: '1.0'
+  source_url: https://github.com/riscv/riscv-debug-spec/releases/tag/1.0
+  license: CC-BY-4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  bytes: 2495279
+  sha256: ce2787b25233a6109c9bc767b2bc497798148b721390f72fb9b48ff0ed986fc8
+  topics:
+  - debug
+  - sdtrig
+  - trigger
+  - tdata
+  - dm
+- id: riscv-iommu
+  title: RISC-V IOMMU Architecture Specification
+  filename: riscv-iommu.pdf
+  repo: riscv-non-isa/riscv-iommu
+  release_tag: '20260222'
+  source_url: https://github.com/riscv-non-isa/riscv-iommu/releases/tag/20260222
+  license: CC-BY-4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  bytes: 1051915
+  sha256: be2134b407a1a3ce5a9da1779cbdc4b4c641ee50ab32676e0a858e5a04ff2b8e
+  topics:
+  - iommu
+  - dma
+  - translation
+- id: riscv-reri
+  title: RISC-V RAS Error Record Register Interface (RERI)
+  filename: riscv-reri.pdf
+  repo: riscv-non-isa/riscv-ras-eri
+  release_tag: v1.0
+  source_url: https://github.com/riscv-non-isa/riscv-ras-eri/releases/tag/v1.0
+  license: CC-BY-4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  bytes: 183873
+  sha256: 80da117cf2034dcb395c5d86837ae591face8b6354413707f9a3b4230e135fb4
+  topics:
+  - reri
+  - ras
+  - ecc
+  - error
+- id: riscv-iopmp
+  title: RISC-V IOPMP Architecture Specification
+  filename: riscv-iopmp-v0.86-20261126.pdf
+  repo: riscv-non-isa/riscv-iopmp
+  release_tag: v0.86
+  source_url: https://github.com/riscv-non-isa/riscv-iopmp/releases/tag/v0.86
+  license: CC-BY-4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  bytes: 910144
+  sha256: 86d4d255258692fb95730551ee3414b19a127d1700b45db8cbb05eace2cae7ba
+  topics:
+  - iopmp
+  - pmp
+  - io
+- id: riscv-sbi
+  title: RISC-V Supervisor Binary Interface (SBI)
+  filename: riscv-sbi.pdf
+  repo: riscv-non-isa/riscv-sbi-doc
+  release_tag: v3.0
+  source_url: https://github.com/riscv-non-isa/riscv-sbi-doc/releases/tag/v3.0
+  license: CC-BY-4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  bytes: 737972
+  sha256: 2fc63fd1ab68d2df302c509763ed893fb5ed8a83523bac9246b98020d0c19cd9
+  topics:
+  - sbi
+  - firmware
+  - supervisor

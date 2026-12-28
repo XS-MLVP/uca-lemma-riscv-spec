@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=80", "setuptools-scm>=8", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uca-lemma-riscv-spec"
+dynamic = ["version"]
+description = "Optional CC-BY-4.0 official RISC-V specification PDF reference bundle and skill for UCAgent / ToffeeUT"
+readme = "README.md"
+authors = [
+    {name = "XS-MLVP", email = "unitychip@bosc.ac.cn"},
+]
+license = "CC-BY-4.0"
+license-files = ["LICENSE", "ATTRIBUTION.md"]
+requires-python = ">=3.11"
+dependencies = ["pyyaml>=6.0"]
+keywords = ["ucagent", "toffee", "riscv", "specifications", "hardware-verification"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+    "Topic :: Documentation",
+]
+
+[project.urls]
+Homepage = "https://github.com/XS-MLVP/uca-lemma-riscv-spec"
+Repository = "https://github.com/XS-MLVP/uca-lemma-riscv-spec"
+Issues = "https://github.com/XS-MLVP/uca-lemma-riscv-spec/issues"
+
+[project.scripts]
+uca-lemma-riscv-spec = "uca_lemma_riscv_spec.cli:main"
+
+[project.entry-points."ucagent.skill_packages"]
+uca-lemma-riscv-spec = "uca_lemma_riscv_spec:skill_root"
+
+[tool.setuptools_scm]
+fallback_version = "0.1.0"
+tag_regex = '^v(?P<version>\d+\.\d+\.\d+)$'
+local_scheme = "no-local-version"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+uca_lemma_riscv_spec = ["index.yaml", "pdfs/*.pdf", "skills/**/*.md"]

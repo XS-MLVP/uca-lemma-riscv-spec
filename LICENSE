@@ -1,0 +1,10 @@
+Creative Commons Attribution 4.0 International (CC-BY-4.0)
+
+Official specification PDFs under src/uca_lemma_riscv_spec/pdfs/ are distributed under
+the Creative Commons Attribution 4.0 International License (CC-BY-4.0):
+  https://creativecommons.org/licenses/by/4.0/
+  https://creativecommons.org/licenses/by/4.0/legalcode
+
+Package code/metadata (pyproject.toml, __init__.py, index.yaml, tests/) are
+licensed under the Apache License 2.0 (see ATTRIBUTION.md for exact provenance,
+release tags, URLs, SHA-256 digests, and RISC-V trademark notices).
